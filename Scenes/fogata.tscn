@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://g34nyyl4ayhc"]
+
+[ext_resource type="Texture2D" uid="uid://ynwwgs6jnojk" path="res://Assets/Sprites/Europa/Props/fogata.png" id="1_61jfa"]
+[ext_resource type="Script" uid="uid://ck8kfobsxs3f0" path="res://Mechanics/Components/HitboxComponent.cs" id="1_pxkx0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pxkx0"]
+
+[node name="Fogata" type="Area2D" unique_id=437652242]
+script = ExtResource("1_pxkx0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=195395162]
+shape = SubResource("RectangleShape2D_pxkx0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=539481857]
+texture = ExtResource("1_61jfa")
+hframes = 10

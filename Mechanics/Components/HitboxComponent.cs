@@ -6,7 +6,10 @@ public partial class HitboxComponent : Area2D
 
     public override void _Ready()
     {
-        // Por defecto en colisiones, deshabilitamos la máscara para no colisionar consigo mismo
-        // La detección la gestionará el Hurtbox.
+        if (CollisionLayer == 1 && CollisionMask == 1)
+        {
+            CollisionLayer = 16;
+            CollisionMask = 0;
+        }
     }
 }

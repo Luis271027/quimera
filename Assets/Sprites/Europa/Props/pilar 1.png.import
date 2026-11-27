@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cecbhitxdpr6k"
-path="res://.godot/imported/FONDO QUIMERA(Capa 4) _0001.png-39d8f30f5e91d72672b385ed24887a3d.ctex"
+uid="uid://c7068f5bm22v5"
+path="res://.godot/imported/pilar 1.png-a12656aceb3caba57db204f2b458d300.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/Europa/Background/FONDO QUIMERA(Capa 4) _0001.png"
-dest_files=["res://.godot/imported/FONDO QUIMERA(Capa 4) _0001.png-39d8f30f5e91d72672b385ed24887a3d.ctex"]
+source_file="res://Assets/Sprites/Europa/Props/pilar 1.png"
+dest_files=["res://.godot/imported/pilar 1.png-a12656aceb3caba57db204f2b458d300.ctex"]
 
 [params]
 

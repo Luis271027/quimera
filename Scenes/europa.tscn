@@ -1,0 +1,162 @@
+[gd_scene format=4 uid="uid://dmmpblj1xtiwk"]
+
+[ext_resource type="Texture2D" uid="uid://cruexvswhi7dg" path="res://Assets/Sprites/Europa/Background/FONDO 1(Capa 1) _0001.png" id="1_6gqtu"]
+[ext_resource type="Texture2D" uid="uid://b6iuoy3bollwb" path="res://Assets/Sprites/Europa/Background/FONDO 1(Capa 4) _0001.png" id="2_ttnwr"]
+[ext_resource type="Texture2D" uid="uid://c1cly72yuadti" path="res://Assets/Sprites/Europa/Background/FONDO 1(Capa 5) _0001.png" id="3_dtq0e"]
+[ext_resource type="Texture2D" uid="uid://ch1ykdihhw4i" path="res://Assets/Sprites/Europa/Background/FONDO 1(Capa 6) _0001.png" id="4_kco67"]
+[ext_resource type="Texture2D" uid="uid://cks3kupf2mv1l" path="res://Assets/Sprites/Europa/Background/FONDO 1(Capa 3) _0001.png" id="5_qvsah"]
+[ext_resource type="Texture2D" uid="uid://b641furcjm1ql" path="res://Assets/Sprites/Europa/Tilesets/TILSET QUIMERA.png" id="6_8ff4d"]
+[ext_resource type="PackedScene" uid="uid://bv2mrkjxgpn7l" path="res://Entities/Player/player.tscn" id="8_h05yo"]
+[ext_resource type="PackedScene" uid="uid://d0ekcl2s11b00" path="res://Entities/Enemies/enemy.tscn" id="9_u0sde"]
+[ext_resource type="PackedScene" uid="uid://g34nyyl4ayhc" path="res://Scenes/fogata.tscn" id="10_3cypw"]
+[ext_resource type="Script" uid="uid://drmorxedyflk8" path="res://Mechanics/GameCamera.cs" id="11_71e6u"]
+
+[sub_resource type="Gradient" id="Gradient_xg2of"]
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_6gqtu"]
+frequency = 0.007
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ttnwr"]
+noise = SubResource("FastNoiseLite_6gqtu")
+color_ramp = SubResource("Gradient_xg2of")
+seamless = true
+normalize = false
+seamless_blend_skirt = 0.3
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e20k2"]
+texture = ExtResource("6_8ff4d")
+margins = Vector2i(1, 1)
+separation = Vector2i(1, 1)
+texture_region_size = Vector2i(32, 32)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+2:5/0 = 0
+1:5/0 = 0
+0:5/0 = 0
+3:4/0 = 0
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+5:4/0 = 0
+4:4/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_1jmy7"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_e20k2")
+
+[node name="Europa" type="Node2D" unique_id=967353455]
+
+[node name="Fondo" type="Node2D" parent="." unique_id=1966507801]
+position = Vector2(2, 90)
+scale = Vector2(0.67, 0.67)
+
+[node name="FogParallax2" type="Parallax2D" parent="Fondo" unique_id=48755180]
+z_index = -10
+scroll_scale = Vector2(1.3, 1)
+repeat_size = Vector2(512, 0)
+autoscroll = Vector2(-5, 0)
+repeat_times = 5
+
+[node name="FogSprite" type="Sprite2D" parent="Fondo/FogParallax2" unique_id=1479800914]
+modulate = Color(0.99607843, 0.87058824, 0.74509805, 0.9019608)
+texture = SubResource("NoiseTexture2D_ttnwr")
+
+[node name="Capa1" type="Parallax2D" parent="Fondo" unique_id=1883612749]
+z_index = -10
+
+[node name="Sprite2D" type="Sprite2D" parent="Fondo/Capa1" unique_id=579273988]
+z_index = -10
+texture = ExtResource("1_6gqtu")
+
+[node name="Capa2" type="Parallax2D" parent="Fondo" unique_id=218485034]
+z_index = -10
+
+[node name="Sprite2D" type="Sprite2D" parent="Fondo/Capa2" unique_id=134684807]
+z_index = -10
+texture = ExtResource("1_6gqtu")
+
+[node name="Capa3" type="Parallax2D" parent="Fondo" unique_id=1597935927]
+z_index = -10
+
+[node name="Sprite2D" type="Sprite2D" parent="Fondo/Capa3" unique_id=722696352]
+z_index = -10
+texture = ExtResource("2_ttnwr")
+
+[node name="Capa4" type="Parallax2D" parent="Fondo" unique_id=1550357249]
+z_index = -10
+
+[node name="Sprite2D" type="Sprite2D" parent="Fondo/Capa4" unique_id=1419214218]
+z_index = -10
+texture = ExtResource("3_dtq0e")
+
+[node name="Capa5" type="Parallax2D" parent="Fondo" unique_id=193669666]
+z_index = -10
+
+[node name="Sprite2D" type="Sprite2D" parent="Fondo/Capa5" unique_id=1372880474]
+z_index = -10
+texture = ExtResource("4_kco67")
+
+[node name="Capa6" type="Parallax2D" parent="Fondo" unique_id=771757164]
+z_index = -10
+
+[node name="Sprite2D" type="Sprite2D" parent="Fondo/Capa6" unique_id=1624093849]
+texture = ExtResource("5_qvsah")
+
+[node name="FogParallax" type="Parallax2D" parent="Fondo" unique_id=214415619]
+z_index = 2
+scroll_scale = Vector2(1.3, 1)
+repeat_size = Vector2(512, 0)
+autoscroll = Vector2(-35, 0)
+repeat_times = 5
+
+[node name="FogSprite" type="Sprite2D" parent="Fondo/FogParallax" unique_id=2095319136]
+modulate = Color(0.99607843, 0.87058824, 0.74509805, 0.29803923)
+texture = SubResource("NoiseTexture2D_ttnwr")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Fondo" unique_id=719402273]
+position = Vector2(-2.9850745, -134.32835)
+scale = Vector2(1.4925373, 1.4925373)
+tile_map_data = PackedByteArray("AAAAAAgAAAABAAMAAAABAAgAAAABAAMAAAACAAgAAAABAAMAAAADAAgAAAABAAMAAAAEAAgAAAABAAMAAAAFAAgAAAABAAMAAAAGAAgAAAABAAMAAAAHAAgAAAABAAMAAAAIAAgAAAABAAMAAAAJAAgAAAABAAMAAAAKAAgAAAABAAMAAAALAAgAAAABAAMAAAAMAAgAAAABAAMAAAANAAgAAAACAAMAAAD//wgAAAABAAMAAAD+/wgAAAABAAMAAAD9/wgAAAABAAMAAAD8/wgAAAABAAMAAAD7/wgAAAABAAMAAAD6/wgAAAABAAMAAAD5/wgAAAABAAMAAAD4/wgAAAABAAMAAAD3/wgAAAABAAMAAAD2/wgAAAABAAMAAAD1/wgAAAABAAMAAAD0/wgAAAABAAMAAADz/wgAAAABAAMAAADy/wgAAAABAAMAAADx/wgAAAABAAMAAADw/wgAAAABAAMAAAA=")
+tile_set = SubResource("TileSet_1jmy7")
+
+[node name="Player" parent="." unique_id=1183293170 instance=ExtResource("8_h05yo")]
+position = Vector2(60, 195)
+KnockbackForce = 200.0
+
+[node name="Enemy" parent="." unique_id=1471629270 instance=ExtResource("9_u0sde")]
+position = Vector2(-410, 241)
+scale = Vector2(2, 2)
+
+[node name="Fogata" parent="." unique_id=437652242 instance=ExtResource("10_3cypw")]
+position = Vector2(251, 242)
+
+[node name="GameCamera" type="Camera2D" parent="." unique_id=804405829 node_paths=PackedStringArray("_target")]
+script = ExtResource("11_71e6u")
+_target = NodePath("../Player")

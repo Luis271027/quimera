@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Quimera"
-run/main_scene="uid://takaajxg3xcn"
+run/main_scene="uid://dmmpblj1xtiwk"
 config/features=PackedStringArray("4.6", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
 

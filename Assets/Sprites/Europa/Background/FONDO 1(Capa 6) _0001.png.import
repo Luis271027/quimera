@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0atsieec3x3n"
-path="res://.godot/imported/pilar 2.png-43bc4b77462a46e493aa0f5b1d37328c.ctex"
+uid="uid://ch1ykdihhw4i"
+path="res://.godot/imported/FONDO 1(Capa 6) _0001.png-8c8106eab9af93e9738028e9158cacee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/Europa/Props/pilar 2.png"
-dest_files=["res://.godot/imported/pilar 2.png-43bc4b77462a46e493aa0f5b1d37328c.ctex"]
+source_file="res://Assets/Sprites/Europa/Background/FONDO 1(Capa 6) _0001.png"
+dest_files=["res://.godot/imported/FONDO 1(Capa 6) _0001.png-8c8106eab9af93e9738028e9158cacee.ctex"]
 
 [params]
 

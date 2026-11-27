@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://n7hqpw571s3m"
-path="res://.godot/imported/FONDO 4 (NUBES).png-5d21d6f5f2f37f33cefa78dced9ba2b9.ctex"
+uid="uid://c1cly72yuadti"
+path="res://.godot/imported/FONDO 1(Capa 5) _0001.png-b95caad01aaf48f7d015203a9e1142ef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/Europa/Background/FONDO 4 (NUBES).png"
-dest_files=["res://.godot/imported/FONDO 4 (NUBES).png-5d21d6f5f2f37f33cefa78dced9ba2b9.ctex"]
+source_file="res://Assets/Sprites/Europa/Background/FONDO 1(Capa 5) _0001.png"
+dest_files=["res://.godot/imported/FONDO 1(Capa 5) _0001.png-b95caad01aaf48f7d015203a9e1142ef.ctex"]
 
 [params]
 

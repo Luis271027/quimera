@@ -202,7 +202,7 @@ _target = NodePath("../Player")
 position = Vector2(145, 233)
 
 [node name="Moneda2" parent="Monedas" instance=ExtResource("coin")]
-position = Vector2(213, 224)
+position = Vector2(251, 153)
 
 [node name="Moneda3" parent="Monedas" instance=ExtResource("coin")]
 position = Vector2(342, 231)
